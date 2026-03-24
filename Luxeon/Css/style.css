@@ -1,0 +1,511 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Lexend+Giga:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Lexend+Giga:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Afacad Flux", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings: "slnt" 0;
+ }
+
+.loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #b08b6d;
+    color: white;
+    font-family: "Lexend Giga", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    z-index: 1000;
+    transition: opacity 2s ease-out, visibility 5s ease-in;
+}
+
+.loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+
+
+
+
+@keyframes fadeIn1 {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.logo {
+    font-family: "Lexend Giga", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 19px;
+    position: relative;
+    top: -50px;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: fadeIn2 1s 0.8s forwards; 
+    text-align: center;
+    letter-spacing: 0px;
+    left: 11px;
+}
+
+.navbar > p{
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn1 1s 0.8s forwards; 
+    text-align: center;
+    font-size: 14px;
+    position: relative;
+    text-transform: lowercase;
+    left: 7px;
+}
+
+
+@keyframes fadeIn2 {
+    to {
+      opacity: 1;
+     
+      letter-spacing: 7px;
+}
+}
+
+.navbar > .left-nav {
+    opacity: 0;
+    transform: translateY(-40px);
+    animation: fadeIn 1s 0.8s forwards; 
+    display: flex;
+}
+
+@keyframes fadeIn {
+    to {
+      opacity: 1;
+      
+}}
+
+.navbar > .left-nav > li > button {
+    outline: none;
+    background-color: none;
+    background: none;
+    border: none;
+    text-transform: uppercase;
+    font-family: "Lexend Giga", serif;
+    position: relative;
+    left: 50px; cursor: pointer;
+    
+}
+
+.navbar > .left-nav > li {
+    list-style-type: none;
+    text-decoration: none;
+    text-align: left;
+    margin-right: 50px;
+    width: 120px;
+    line-height: 80px;
+}
+.left-nav .a{
+    cursor: pointer;
+}
+.navbar > .left-nav > li > a {
+    text-decoration: none;
+    color: black;
+
+    font-family: "Lexend Giga", serif;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+
+.navbar > .right-nav {
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: fadeIn 1s 0.8s forwards; 
+    display: flex;
+}
+
+@keyframes fadeIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+}
+}
+
+
+.navbar > .right-nav > li {
+    list-style-type: none;
+    margin-right: 60px;
+}
+
+.navbar > .right-nav > li > a {
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-family: "Lexend Giga", serif;
+    font-size: 13px;
+    text-align: right;
+    position: relative;
+    left: 820px;
+    top:-75px;
+}
+
+
+.main {
+    position: relative;
+    left: 20px;
+    top: -100px;
+    margin-top: 70px;
+}
+.main > .img1 {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeIn 1s 0.8s forwards; 
+    width: 275px;
+    align-items: center;
+    rotate: 17deg;
+    position: relative;
+    left: 90px;
+    box-shadow: #b69d89e3 -5px 5px, #b69d8998 -10px 10px, #b69d898e -15px 15px, #b69d897a -20px 20px, #b59d8a60 -25px 25px;
+}
+
+@keyframes fadeIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+}
+}
+
+.main > .img2 {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeIn 1s 0.8s forwards; 
+    width: 265px;
+    align-items: center;
+    rotate: -12deg;
+    position: relative;
+    left: 560px;
+    box-shadow: #b69d89e3 5px 5px, #b69d8998 10px 10px, #b69d898e 15px 15px, #b69d897a 20px 20px, #b59d8a60 25px 25px;
+}
+
+@keyframes fadeIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+}
+}
+
+.main > .img3 {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeIn 1s 0.8s forwards; 
+    width: 240px;
+    align-items: center;
+    rotate: -5deg;
+    position: relative;
+    top: 80px;
+    left: -30px;
+    box-shadow: #b69d89e3 0px 5px, #b69d8998 0px 10px, #b69d898e 0px 15px, #b69d897a 0px 20px, #b59d8a60 0px 25px;
+}
+
+@keyframes fadeIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+}
+}
+
+.fashion {
+    font-family: "Lexend Giga", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn8 1s 0.8s forwards;
+    font-size: 100px;
+    z-index: -100;
+    width: 1000px;
+    position: absolute;
+    text-align: center;
+    left: 100px;
+    letter-spacing: 7px;
+
+}
+
+@keyframes fadeIn8 {
+    to {
+      opacity: 1
+      ;
+      transform: translateY(0);
+      letter-spacing: 0;
+}
+}
+
+.fashion1 {
+    font-family: "Lexend Giga", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn8 1s 0.8s forwards;
+    font-size: 100px;
+    z-index: 100;
+    width: 1000px;
+    position: absolute;
+    text-align: center;
+    left: 100px;
+    color: rgba(245, 245, 220, 0);
+    -webkit-text-stroke: 2px;
+    -webkit-text-stroke-color: rgb(0, 0, 0);
+    letter-spacing: 7px;
+}
+
+@keyframes fadeIn8 {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+      letter-spacing: 0;
+}
+}
+
+  
+.about {
+    font-family: "Lexend Giga", serif;
+    font-weight: 300;
+    font-size: 60px;
+    text-transform: uppercase;
+    position: relative;
+    top: 150px;
+    text-align: center;
+    margin-top: 0;
+}
+
+.about > #ab1 {
+    font-size: 20px;
+    font-family: "Afacad Flux", serif;
+  font-optical-sizing: auto;
+  font-weight: 388;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0;
+    text-transform: none;
+    width: 500px;
+    text-align: left;
+    position: absolute;
+    left: 100px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.about > #ab2 {
+    font-size: 20px;
+    font-family: "Afacad Flux", serif;
+  font-optical-sizing: auto;
+  font-weight: 388;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0;
+    text-transform: none;
+    width: 500px;
+    position: absolute;
+    text-align: right;
+    left: 600px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.categories {
+    font-family: "Lexend Giga", serif;
+    font-weight: 300;
+    font-size: 60px;
+    text-transform: uppercase;
+    position: relative;
+    text-align: center;
+    padding: 20px;
+    top: 350px;
+    margin-bottom: 500px;
+}
+
+.categories > h6 {
+    margin-bottom: 40px;
+}
+
+.catimg {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.catimg a {
+    position: relative;
+    overflow: hidden;
+    border-radius: 3px;
+    display: block;
+    width: 200px;
+    height: 250px;
+}
+
+.catimg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease-in-out, filter 0.4s ease-in-out;
+}
+
+.catimg a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.7), transparent);
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+}
+
+.catimg a .text-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgba(255, 255, 255, 0.742);
+    font-size: 18px;
+    font-weight: 300;
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+    text-transform: uppercase;
+    opacity: 30px;
+
+}
+
+.catimg a:hover img {
+    transform: scale(1.1);
+    filter: brightness(0.8);
+}
+
+.catimg a:hover::after {
+    opacity: 1;
+}
+
+.catimg a:hover .text-overlay {
+    opacity: 1;
+}
+
+
+
+
+
+.container {
+    background: white;
+    padding: 30px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    width: 80%;
+    text-align: center;
+    margin-left: 85px;
+}
+.container h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #b49175;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+button:hover {
+    background: #9a7c63;
+}
+
+.video-section {
+    width: 100%;
+    height: 400px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.video-section video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -10000000;
+    filter: brightness(50%)
+}
+
+.bottom > .logob{
+    font-family: "Lexend Giga", serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 20px;
+    position: relative;
+    top: 90px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 7px;
+    text-align: center;
+}
+
+.bottom > p {
+    text-align: center;
+    font-size: 14px;
+    position: relative;
+    text-transform: lowercase;
+    color: white;
+    top:130px;
+    text-align: center;
+    right: 2px;
+}
+
+.bottum > p {
+    text-align: center;
+    position: relative;
+    color: white;
+    top: 390px;
+
+}

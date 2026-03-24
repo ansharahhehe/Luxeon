@@ -1,0 +1,354 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad:wght@300;400;500&family=Lexend+Giga:wght@300;400;600&display=swap');
+
+:root {
+    --primary-color: #b08b6d;
+    --secondary-color: #9a7c63;
+    --text-color: #333;
+    --light-text: #fff;
+    --dark-bg: #222;
+    --social-instagram: #E1306C;
+    --social-facebook: #3B5998;
+    --social-twitter: #1DA1F2;
+    --social-youtube: #FF0000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Afacad", sans-serif;
+    font-weight: 300;
+    color: var(--text-color);
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background-color: rgba(255, 255, 255, 0.95);
+    position: relative;
+    z-index: 100;
+}
+
+.left-nav, .right-nav {
+    display: flex;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-family: "Lexend Giga", sans-serif;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover, .navbar a.active {
+    color: var(--primary-color);
+}
+
+.logo {
+    font-family: "Lexend Giga", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.hamburger span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: var(--text-color);
+    margin: 5px 0;
+    transition: all 0.3s ease;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 60vh;
+    overflow: hidden;
+}
+
+.image-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.header-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.header-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--light-text);
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 300;
+    font-family: "Lexend Giga", sans-serif;
+    text-transform: lowercase;
+    text-align: center;
+    width: 100%;
+    padding: 0 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Social Links */
+.social-main {
+    padding: 3rem 5%;
+    text-align: center;
+}
+
+.social-title {
+    font-family: "Lexend Giga", sans-serif;
+    font-weight: 300;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    margin-bottom: 2rem;
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: fadeIn 1s 0.8s forwards;
+}
+
+.social-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.social-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    text-decoration: none;
+    color: var(--light-text);
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s 0.8s forwards;
+}
+
+.social-link i {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.social-link span {
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+.social-link:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.instagram { background-color: var(--social-instagram); }
+.facebook { background-color: var(--social-facebook); }
+.twitter { background-color: var(--social-twitter); }
+.youtube { background-color: var(--social-youtube); }
+
+/* Footer */
+.footer {
+    position: relative;
+    height: 400px;
+    color: var(--light-text);
+    text-align: center;
+    overflow: hidden;
+    margin-top: 3rem;
+}
+
+.video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.video-background video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.5);
+}
+
+.footer-content {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.footer-text {
+    font-size: 0.9rem;
+    text-transform: lowercase;
+    margin-bottom: 1rem;
+}
+
+.footer-logo {
+    font-family: "Lexend Giga", sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    margin-bottom: 2rem;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    position: absolute;
+    bottom: 2rem;
+    left: 0;
+    width: 100%;
+}
+
+.footer-bottom p {
+    font-size: 0.8rem;
+}
+
+.fa-heart {
+    color: #ff6b6b;
+    margin-left: 0.3rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 1.5rem 3%;
+    }
+    
+    .social-main {
+        padding: 2rem 3%;
+    }
+}
+
+@media (max-width: 768px) {
+    .left-nav, .right-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.95);
+        padding: 1rem 0;
+        flex-direction: column;
+        align-items: center;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    }
+    
+    .left-nav.active, .right-nav.active {
+        display: flex;
+    }
+    
+    .navbar ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .logo {
+        position: static;
+        transform: none;
+        margin: 0 auto;
+    }
+    
+    .hamburger {
+        display: block;
+        z-index: 101;
+    }
+    
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+    
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -6px);
+    }
+    
+    .hero {
+        height: 50vh;
+    }
+    
+    .social-links {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 1rem;
+    }
+    
+    .hero {
+        height: 40vh;
+    }
+    
+    .social-links {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer {
+        height: 300px;
+    }
+    
+    .footer-logo {
+        font-size: 1.1rem;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}

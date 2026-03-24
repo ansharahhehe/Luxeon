@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Lexend+Giga:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Lexend+Giga:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Afacad Flux", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings: "slnt" 0;
+ }
+
+
+ @keyframes fadeIn1 {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.logo {
+    font-family: "Lexend Giga", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 19px;
+    position: relative;
+    top: -50px;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: fadeIn2 1s 0.8s forwards; 
+    text-align: center;
+    letter-spacing: 0px;
+    left: 11px;
+}
+
+.navbar > p{
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn1 1s 0.8s forwards; 
+    text-align: center;
+    font-size: 14px;
+    position: relative;
+    text-transform: lowercase;
+    left: 7px;
+}
+
+
+@keyframes fadeIn2 {
+    to {
+      opacity: 1;
+     
+      letter-spacing: 7px;
+}
+}
+
+.navbar > .left-nav {
+    opacity: 0;
+    transform: translateY(-40px);
+    animation: fadeIn 1s 0.8s forwards; 
+    display: flex;
+}
+
+@keyframes fadeIn {
+    to {
+      opacity: 1;
+      
+}}
+
+.navbar > .left-nav > li > button {
+    outline: none;
+    background-color: none;
+    background: none;
+    border: none;
+    text-transform: uppercase;
+    font-family: "Lexend Giga", serif;
+    position: relative;
+    left: 50px; cursor: pointer;
+    
+}
+
+.navbar > .left-nav > li {
+    list-style-type: none;
+    text-decoration: none;
+    text-align: left;
+    margin-right: 50px;
+    width: 120px;
+    line-height: 80px;
+}
+.left-nav .a{
+    cursor: pointer;
+}
+.navbar > .left-nav > li > a {
+    text-decoration: none;
+    color: black;
+
+    font-family: "Lexend Giga", serif;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+
+.navbar > .right-nav {
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: fadeIn 1s 0.8s forwards; 
+    display: flex;
+}
+
+@keyframes fadeIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+}
+}
+
+
+.navbar > .right-nav > li {
+    list-style-type: none;
+    margin-right: 60px;
+}
+
+.navbar > .right-nav > li > a {
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-family: "Lexend Giga", serif;
+    font-size: 13px;
+    text-align: right;
+    position: relative;
+    left: 820px;
+    top:-75px;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.product-section {
+    padding: 40px 20px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 350px;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    max-width: 200px;
+    height: 200px; 
+    overflow: hidden;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: opacity 0.3s ease-in-out;
+}
+
+.hover-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+
+.image-container:hover .hover-img {
+    opacity: 1;
+}
+
+.image-container:hover .default-img {
+    opacity: 0;
+}
+
+button {
+    display: block;
+    width: 80%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 30px;
+    transition: background 0.3s ease;
+    transition: border-radius 0.9s ease;
+    transition: font-size 0.4s ease;
+}
+
+
+
+.video-section {
+    width: 100%;
+    height: 400px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.video-section video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -10000000;
+    filter: brightness(50%)
+}
+
+.bottom > .logob{
+    font-family: "Lexend Giga", serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 20px;
+    position: relative;
+    top: 90px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 7px;
+    text-align: center;
+}
+
+.bottom > p {
+    text-align: center;
+    font-size: 14px;
+    position: relative;
+    text-transform: lowercase;
+    color: white;
+    top:130px;
+    text-align: center;
+    right: 2px;
+}
+
+.bottum > p {
+    text-align: center;
+    position: relative;
+    color: white;
+    top: 390px;
+
+}
+
+

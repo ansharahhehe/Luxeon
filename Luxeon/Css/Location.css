@@ -1,0 +1,229 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Lexend+Giga:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Lexend+Giga:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Afacad Flux", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings: "slnt" 0;
+ }
+
+ .logo {
+    font-family: "Lexend Giga", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 19px;
+    position: relative;
+    top: -50px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: fadeIn2 1s 0.8s forwards; 
+    text-align: center;
+    letter-spacing: 0px;
+    left: 11px;
+}
+
+.navbar > p{
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn1 1s 0.8s forwards; 
+    text-align: center;
+    font-size: 14px;
+    position: relative;
+    text-transform: lowercase;
+    left: 7px;
+}
+
+
+@keyframes fadeIn2 {
+    to {
+      opacity: 1;
+     
+      letter-spacing: 7px;
+}
+}
+
+.navbar > .left-nav {
+    opacity: 0;
+    transform: translateY(-40px);
+    animation: fadeIn 1s 0.8s forwards; 
+    display: flex;
+}
+
+@keyframes fadeIn {
+    to {
+      opacity: 1;
+      
+}}
+
+.navbar > .left-nav > li > button {
+    outline: none;
+    background-color: none;
+    background: none;
+    border: none;
+    text-transform: uppercase;
+    font-family: "Lexend Giga", serif;
+    position: relative;
+    left: 50px; cursor: pointer;
+    
+}
+
+.navbar > .left-nav > li {
+    list-style-type: none;
+    text-decoration: none;
+    text-align: left;
+    margin-right: 50px;
+    width: 120px;
+    line-height: 80px;
+}
+.left-nav .a{
+    cursor: pointer;
+}
+.navbar > .left-nav > li > a {
+    text-decoration: none;
+    color: black;
+
+    font-family: "Lexend Giga", serif;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+
+.navbar > .right-nav {
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: fadeIn 1s 0.8s forwards; 
+    display: flex;
+}
+
+@keyframes fadeIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+}
+}
+
+
+.navbar > .right-nav > li {
+    list-style-type: none;
+    margin-right: 60px;
+}
+
+.navbar > .right-nav > li > a {
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-family: "Lexend Giga", serif;
+    font-size: 13px;
+    text-align: right;
+    position: relative;
+    left: 820px;
+    top: -95px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 0;
+}
+h2 {
+    text-align: center;
+    color: #000000;
+    margin-bottom: 10px;
+}
+.map {
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    outline: none;
+    border: none;
+}
+.form-group {
+    margin-bottom: 15px;
+}
+label {
+    font-weight: bold;
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #b49175;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background-color: #9a7c63;
+}
+
+.video-section {
+    width: 100%;
+    height: 400px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.video-section video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -10000000;
+    filter: brightness(50%)
+}
+
+.bottom > .logob{
+    font-family: "Lexend Giga", serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 20px;
+    position: relative;
+    top: 90px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 7px;
+    text-align: center;
+}
+
+.bottom > p {
+    text-align: center;
+    font-size: 14px;
+    position: relative;
+    text-transform: lowercase;
+    color: white;
+    top:130px;
+    text-align: center;
+    right: 2px;
+}
+
+.bottum > p {
+    text-align: center;
+    position: relative;
+    color: white;
+    top: 390px;
+
+}
